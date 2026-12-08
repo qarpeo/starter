@@ -16,21 +16,21 @@
   },
   "dependencies": {
     "@nuxt/ui": "^4.13.1",
-    "nuxt": "npm:nuxt-nightly@^5.0.0-2611292337-e34e7e4",
-    "qarpeo": "^0.4.19",
+    "nuxt": "npm:nuxt-nightly@^5.0.0-2612080021-2ce3f19",
+    "qarpeo": "^0.6.0",
     "tailwindcss": "^4.3.5",
-    "vue": "^3.5.46",
-    "vue-router": "^5.5.3"
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.161",
+    "@iconify-json/lucide": "^1.2.165",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.26.0",
       "onFail": "download"
     }
   }
